@@ -3,7 +3,7 @@
 <suite name="Suite">
   <test thread-count="5" name="Test">
     <classes>
-      <class name="com.OrangeHrm.Execution.AddEmpTestCase"/>
+      <class name="com.OrangeHrm.Execution.TestCase_01"/>
     </classes>
   </test> <!-- Test -->
 </suite> <!-- Suite -->

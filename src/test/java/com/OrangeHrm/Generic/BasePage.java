@@ -24,9 +24,7 @@ public class BasePage {
 	public addEmpPageObjects ae ;
 	public LoginPageObjects lp;
 	
-	
-	
-	
+
 	@BeforeClass
 	public void launchBrowser()
 	{
