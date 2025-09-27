@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-26T15:01:05 IST" name="Default suite" finished-at="2025-09-26T15:01:17 IST" duration-ms="12439">
+    <groups>
+    </groups>
+    <test started-at="2025-09-26T15:01:05 IST" name="Default test" finished-at="2025-09-26T15:01:17 IST" duration-ms="12439">
+      <class name="com.OrangeHrm.Execution.TestCase_01">
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:com.OrangeHrm.Execution.TestCase_01@44c03695]" started-at="2025-09-26T15:01:05 IST" name="launchBrowser" finished-at="2025-09-26T15:01:10 IST" duration-ms="4813" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method is-config="true" signature="loginApplication()[pri:0, instance:com.OrangeHrm.Execution.TestCase_01@44c03695]" started-at="2025-09-26T15:01:10 IST" name="loginApplication" finished-at="2025-09-26T15:01:10 IST" duration-ms="647" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginApplication -->
+        <test-method signature="addEmp()[pri:0, instance:com.OrangeHrm.Execution.TestCase_01@44c03695]" started-at="2025-09-26T15:01:10 IST" name="addEmp" finished-at="2025-09-26T15:01:15 IST" duration-ms="4923" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addEmp -->
+        <test-method is-config="true" signature="logoutApplication()[pri:0, instance:com.OrangeHrm.Execution.TestCase_01@44c03695]" started-at="2025-09-26T15:01:15 IST" name="logoutApplication" finished-at="2025-09-26T15:01:17 IST" duration-ms="1672" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutApplication -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.OrangeHrm.Execution.TestCase_01@44c03695]" started-at="2025-09-26T15:01:17 IST" name="closeBrowser" finished-at="2025-09-26T15:01:17 IST" duration-ms="337" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- com.OrangeHrm.Execution.TestCase_01 -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
